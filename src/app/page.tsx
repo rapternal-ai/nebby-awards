@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Card, CardBody } from "@/components/ui/card";
+import { Footer } from "@/components/footer";
 import { Shield, Users, Award, Eye, MessageCircle, Lock, Trophy } from "lucide-react";
 import { useDemoAuth } from "@/lib/demo-auth";
 import { useNebbys } from "@/lib/nebby-context";
@@ -159,12 +160,7 @@ export default function LandingPage() {
         </Card>
       </section>
 
-      {/* Footer */}
-      <footer className="border-t border-zinc-200 bg-white">
-        <div className="mx-auto max-w-5xl px-4 py-8 text-center text-sm text-zinc-500">
-          <p>&copy; 2025 The Nebby Awards. Built for neighbors, by neighbors.</p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
